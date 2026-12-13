@@ -2,6 +2,10 @@
 
 **练刻由 OpenAI Codex 全权设计与开发。** 从产品交互、界面设计到 Flutter 与 Android 代码、自动化测试和打包，均由 Codex 完成。
 
+**[下载 Android 安装包 v1.0.0（55 MiB）](https://github.com/TiChuXiXi/lianke/releases/download/v1.0.0/LianKe-1.0.0.apk)** · [查看最新版本](https://github.com/TiChuXiXi/lianke/releases/latest) · [SHA-256 校验文件](https://github.com/TiChuXiXi/lianke/releases/download/v1.0.0/SHA256.txt)
+
+支持 Android 7.0 及以上。用手机打开下载的 APK，按系统提示安装即可。
+
 练刻是一款离线的 Android 健身计划与打卡应用。你可以把每一组的节奏和休息时间提前排好，训练时跟着倒计时走。比如计划做 10 次俯卧撑，今天做了 8 次，打卡就记 8 次。下次再练，目标仍是 10 次。
 
 ## 44 秒看一次训练
